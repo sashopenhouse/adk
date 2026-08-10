@@ -2,11 +2,8 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Playfair_Display, Cormorant_Garamond } from "next/font/google";
 import GlobalFooter from "@/components/GlobalFooter";
+import { siteUrl } from "@/utils/siteUrl";
 import "./globals.css";
-
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
 
 const playfairDisplay = Playfair_Display({
   subsets: ['latin'],

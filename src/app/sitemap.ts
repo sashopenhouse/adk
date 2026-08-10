@@ -1,54 +1,27 @@
 import type { MetadataRoute } from 'next';
+import { siteUrl } from '@/utils/siteUrl';
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000');
+type Route = {
+  path: string;
+  lastModified: string;
+  changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'];
+  priority: number;
+};
+
+// `/adk` is intentionally absent — it redirects to `/`.
+const routes: Route[] = [
+  { path: '/', lastModified: '2026-03-31', changeFrequency: 'weekly', priority: 1 },
+  { path: '/adk/boonville', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/adk/old-forge', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/adk/inlet', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/adk/eagle-bay', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/adk/piseco', lastModified: '2026-04-09', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/adk/hinckley', lastModified: '2026-04-09', changeFrequency: 'monthly', priority: 0.8 },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
-  return [
-    {
-      url: `${siteUrl}/`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 1,
-    },
-    {
-      url: `${siteUrl}/adk/boonville`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/adk/old-forge`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/adk/inlet`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/adk/eagle-bay`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/adk/piseco`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/adk/hinckley`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-  ];
+  return routes.map(({ path, ...rest }) => ({
+    url: `${siteUrl}${path}`,
+    ...rest,
+  }));
 }
