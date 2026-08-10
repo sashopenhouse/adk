@@ -560,8 +560,8 @@ export default function AdirondackPageClient() {
           
           {/* Main heading with word-based split animation */}
           <h1 className="hero-title heading-display text-6xl md:text-8xl lg:text-9xl text-creamy-white mb-6" style={{textShadow: '0 0 30px rgba(0,0,0,0.9), 0 0 60px rgba(0,0,0,0.8), 0 4px 20px rgba(0,0,0,0.9)'}}>
-            <span className="hero-word-0 inline-block mr-4" style={{transformOrigin: '50% 50% -30px'}}>Serving</span>
-            <span className="hero-word-1 inline-block mr-4" style={{transformOrigin: '50% 50% -30px'}}>the</span>
+            <span className="hero-word-0 inline-block" style={{transformOrigin: '50% 50% -30px'}}>Serving</span>{' '}
+            <span className="hero-word-1 inline-block" style={{transformOrigin: '50% 50% -30px'}}>the</span>{' '}
             <span className="hero-word-2 inline-block" style={{transformOrigin: '50% 50% -30px'}}>Adirondacks</span>
           </h1>
           

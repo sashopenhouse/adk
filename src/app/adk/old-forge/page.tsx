@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Old Forge Lakefront Property Protection | Adirondack Recreation Security | New York Sash',
+  title: 'Old Forge Lakefront Property Protection',
   description:
-    'Old Forge lakefront property protection - we protect your recreational property year-round, even when you\'re away. Storm-resistant windows, humidity-proof bathrooms, weather siding, reinforced doors. Specialized for Adirondack recreation properties, vacation homes, lake houses. 35+ years expertise, lifetime warranty.',
+    'Old Forge lakefront property protection year-round, even when you\'re away. Storm-resistant windows, weather siding, reinforced doors, dry baths.',
   keywords: 'Old Forge property protection, lakefront property security, Adirondack vacation home protection, Old Forge window installation, storm resistant windows, lake house security, weatherproof siding Old Forge, humidity resistant bathrooms, recreational property protection, Fulton Chain security',
   alternates: {
     canonical: '/adk/old-forge',

@@ -30,7 +30,7 @@ export default function NotFound() {
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-left">
             <Link 
-              href="/adk"
+              href="/"
               className="block p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow border border-oatmeal hover:border-warm-tan"
             >
               <h4 className="font-semibold text-charcoal mb-2">Adirondack Services</h4>
@@ -65,7 +65,7 @@ export default function NotFound() {
         
         <div className="space-y-4">
           <Link 
-            href="/adk"
+            href="/"
             className="inline-block bg-warm-tan hover:bg-charcoal text-charcoal hover:text-creamy-white px-8 py-3 rounded-lg font-medium transition-colors"
           >
             Return to Adirondack Services

@@ -10,7 +10,7 @@ type Route = {
 
 // `/adk` is intentionally absent — it redirects to `/`.
 const routes: Route[] = [
-  { path: '/', lastModified: '2026-03-31', changeFrequency: 'weekly', priority: 1 },
+  { path: '', lastModified: '2026-03-31', changeFrequency: 'weekly', priority: 1 },
   { path: '/adk/boonville', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/adk/old-forge', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/adk/inlet', lastModified: '2026-03-30', changeFrequency: 'monthly', priority: 0.8 },

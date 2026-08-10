@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Hinckley Property Protection Services | Adirondack Home Security | New York Sash',
+  title: 'Hinckley Property Protection',
   description:
-    'Hinckley property protection services - we protect your Adirondack property year-round, even when you\'re away. High-performance windows, moisture-resistant bathrooms, protective siding, and secure doors for long-lasting durability.',
+    'Hinckley property protection year-round, even when you\'re away. High-performance windows, moisture-resistant baths, protective siding, secure doors.',
   keywords:
     'Hinckley property protection, Hinckley NY windows, Hinckley bathroom remodel, weatherproof siding Hinckley, secure entry doors Hinckley, Adirondack seasonal home protection',
   alternates: {

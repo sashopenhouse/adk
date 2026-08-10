@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Inlet Luxury Lakefront Property Security | Premium Adirondack Protection | New York Sash',
+  title: 'Inlet Lakefront Property Security',
   description:
-    'Inlet luxury lakefront property security - we protect your premium property year-round, even when you\'re away. Impact-resistant windows, waterproof bathrooms, premium siding, high-security doors. Specialized for luxury Adirondack properties, Fulton Chain estates. 35+ years expertise, lifetime protection guarantee.',
+    'Inlet lakefront property security year-round, even when you\'re away. Impact-resistant windows, waterproof baths, premium siding, high-security doors.',
   keywords: 'Inlet luxury property protection, premium lakefront security, Inlet window installation, impact resistant windows, luxury property security, Fulton Chain property protection, waterproof bathrooms Inlet, premium siding installation, high security doors, Adirondack luxury home protection',
   alternates: {
     canonical: '/adk/inlet',

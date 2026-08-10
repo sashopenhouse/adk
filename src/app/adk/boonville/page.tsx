@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Boonville Property Protection Services | North Country Security Systems | New York Sash',
+  title: 'Boonville Property Protection',
   description:
-    'Boonville property protection services - we protect your North Country property year-round, even when you\'re away. Weatherproof windows, moisture-resistant bathrooms, storm siding, security doors. 35+ years expertise, lifetime warranty. Serving Boonville, NY and surrounding Adirondack gateway communities.',
+    'Boonville property protection year-round, even when you\'re away. Weatherproof windows, storm siding, secure doors, moisture-resistant baths. 35+ years.',
   keywords: 'Boonville property protection, North Country property security, Boonville window installation, weatherproof windows Boonville, storm siding Boonville NY, secure doors Boonville, moisture resistant bathrooms, seasonal property protection, Adirondack gateway security, Boonville home improvement',
   alternates: {
     canonical: '/adk/boonville',

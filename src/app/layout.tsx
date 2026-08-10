@@ -22,11 +22,11 @@ const cormorantGaramond = Cormorant_Garamond({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "New York Sash | Adirondack Property Protection Specialists - We Protect Year-Round",
-    template: "%s | New York Sash Adirondacks",
+    default: "Adirondack Property Protection Specialists | New York Sash",
+    template: "%s | New York Sash",
   },
   description:
-    "We protect your Adirondack property year-round, even when you're away. 35+ years of weatherproof windows, storm siding, secure doors, moisture-resistant bathrooms. Serving Boonville, Old Forge, Inlet, Eagle Bay with lifetime warranties.",
+    "Adirondack property protection year-round, even when you're away. Weatherproof windows, siding, doors and baths in Boonville, Old Forge, Inlet & Eagle Bay.",
   keywords: [
     "Adirondack property protection",
     "vacation home security",

@@ -301,7 +301,7 @@ export default function TownTemplate({ townData }: TownTemplateProps) {
       {/* Header with Logo */}
       <header className="absolute top-0 left-0 right-0 z-50 px-8 py-6">
         <div className="flex justify-between items-center">
-          <Link href="/adk" className="flex items-center">
+          <Link href="/" className="flex items-center">
             <img 
               src="/images/ny-sash-logo.png" 
               alt="New York Sash" 
@@ -309,7 +309,7 @@ export default function TownTemplate({ townData }: TownTemplateProps) {
             />
           </Link>
           <Link 
-            href="/adk"
+            href="/"
             className="back-link text-creamy-white hover:text-warm-tan transition-colors duration-300 bg-charcoal/50 backdrop-blur-sm px-4 py-2 rounded-full body-sans font-medium"
           >
             ← Back to Adirondack
@@ -488,7 +488,7 @@ export default function TownTemplate({ townData }: TownTemplateProps) {
       <section className="py-16 px-6 bg-oatmeal">
         <div className="max-w-4xl mx-auto text-center">
           <Link 
-            href="/adk"
+            href="/"
             className="inline-flex items-center bg-warm-tan hover:bg-accent-gold text-charcoal px-8 py-4 body-sans font-medium tracking-wide transition-all duration-300 hover:scale-105 rounded-lg"
           >
             ← Explore Other Adirondack Towns

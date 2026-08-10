@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Eagle Bay Wilderness Property Protection | Remote Adirondack Security | New York Sash',
+  title: 'Eagle Bay Wilderness Property Protection',
   description:
-    'Eagle Bay wilderness property protection - we protect your remote property year-round, even when you\'re away. Military-grade windows, sealed bathrooms, armor siding, fortress doors. Specialized for remote Adirondack properties, Great Camps, wilderness estates. Helicopter delivery, extreme weather protection, 35+ years expertise.',
+    'Eagle Bay wilderness property protection year-round, even when you\'re away. Extreme-weather windows, armor siding, sealed baths, fortress doors.',
   keywords: 'Eagle Bay property protection, wilderness property security, remote property protection, Great Camp restoration, Eagle Bay window installation, military grade windows, extreme weather protection, fortress doors, wilderness estate security, helicopter delivery installation',
   alternates: {
     canonical: '/adk/eagle-bay',

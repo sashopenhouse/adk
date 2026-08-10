@@ -5,9 +5,9 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Piseco Property Protection Services | Southern Adirondack Security | New York Sash',
+  title: 'Piseco Property Protection',
   description:
-    'Piseco property protection services - we protect your Adirondack property year-round, even when you\'re away. Weatherproof windows, moisture-resistant bathrooms, durable siding, and secure doors for seasonal and full-time homes.',
+    'Piseco property protection year-round, even when you\'re away. Weatherproof windows, moisture-resistant baths, durable siding, secure doors. 35+ years.',
   keywords:
     'Piseco property protection, Piseco NY windows, Piseco bathroom remodel, seasonal home protection Adirondacks, Piseco siding installation, secure doors Piseco, lake property weatherproofing',
   alternates: {
