@@ -80,6 +80,45 @@ export default function PisecoPage() {
         'Our factory-trained crews deliver clean, reliable installs backed by a lifetime warranty, so your Piseco camp is ready every time you come back up.',
       ],
     },
+    featuredProject: {
+      title: 'A Family Camp on Moffitt Beach Road',
+      location: 'Speculator, NY',
+      homeowner: 'Scott & Ellen',
+      homeownerFrom: 'Clinton, NY',
+      scope: ['Replacement Windows', 'Picture Window', 'Exterior Trim Wrap'],
+      intro: [
+        'This camp has looked out over the water since 1968. The view never changed — but the windows framing it had aged out, with tired seals and bulky frames that chopped the shoreline into pieces.',
+        'We set a wide replacement window into the lakeside wall and wrapped the exterior trim in maintenance-free capping. The sightline from the dining table opened right up, and the camp is sealed and ready for another run of Adirondack seasons.',
+      ],
+      comparisons: [
+        {
+          label: 'The Lakeside Elevation',
+          before: {
+            src: '/images/projects/leuthauser-speculator/exterior-before.jpg',
+            alt: 'Front of the green lakeside camp before the project, showing the original window and weathered painted wood trim',
+            caption: 'Original window and weathered painted trim',
+          },
+          after: {
+            src: '/images/projects/leuthauser-speculator/exterior-after.jpg',
+            alt: 'The same camp elevation after installation, with a new white replacement window and clean wrapped trim',
+            caption: 'New window set into fresh, maintenance-free trim',
+          },
+        },
+        {
+          label: 'From the Dining Table',
+          before: {
+            src: '/images/projects/leuthauser-speculator/interior-before.jpg',
+            alt: 'Interior view toward the lake before the project, with heavy window frames interrupting the water view',
+            caption: 'Heavy frames breaking up the water view',
+          },
+          after: {
+            src: '/images/projects/leuthauser-speculator/interior-after.jpg',
+            alt: 'Interior view toward the lake after the project, with a wide unbroken sightline to the shoreline and docks',
+            caption: 'A clean, wide sightline straight to the water',
+          },
+        },
+      ],
+    },
     successStories: [
       {
         title: 'Cabin Comfort Upgrade',

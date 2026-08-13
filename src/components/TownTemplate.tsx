@@ -6,6 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { TextPlugin } from 'gsap/TextPlugin';
 import Link from 'next/link';
 import { linkifyServices } from '@/utils/serviceLinks';
+import FeaturedProject, { type FeaturedProjectData } from '@/components/FeaturedProject';
 
 gsap.registerPlugin(ScrollTrigger, TextPlugin);
 
@@ -39,6 +40,8 @@ interface TownData {
     title: string;
     content: string[];
   };
+  /** Optional showcase project. Omit to hide the section on a town page. */
+  featuredProject?: FeaturedProjectData;
 }
 
 interface TownTemplateProps {
@@ -217,8 +220,54 @@ export default function TownTemplate({ townData }: TownTemplateProps) {
         }
       );
 
+      // Featured project copy and photography
+      gsap.fromTo(".featured-reveal",
+        { y: 50, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 1,
+          stagger: 0.2,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: ".featured-project",
+            start: "top 80%"
+          }
+        }
+      );
+
+      gsap.fromTo(".featured-underline",
+        { width: 0 },
+        {
+          width: "7rem",
+          duration: 1.2,
+          delay: 0.4,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: ".featured-project",
+            start: "top 80%"
+          }
+        }
+      );
+
+      gsap.fromTo(".featured-photo",
+        { y: 60, opacity: 0, scale: 0.94 },
+        {
+          y: 0,
+          opacity: 1,
+          scale: 1,
+          duration: 0.9,
+          stagger: 0.12,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: ".featured-project",
+            start: "top 75%"
+          }
+        }
+      );
+
       // Section headers with underline animation
-      gsap.fromTo(".section-header", 
+      gsap.fromTo(".section-header",
         { y: 50, opacity: 0 },
         {
           y: 0,
@@ -345,6 +394,11 @@ export default function TownTemplate({ townData }: TownTemplateProps) {
           </p>
         </div>
       </section>
+
+      {/* Featured Project — placed directly below the hero for prominence */}
+      {townData.featuredProject && (
+        <FeaturedProject project={townData.featuredProject} townName={townData.name} />
+      )}
 
       {/* Targeted Content Section */}
       <section ref={contentRef} className="py-24 px-6 bg-oatmeal parallax-section">

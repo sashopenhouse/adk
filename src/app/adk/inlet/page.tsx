@@ -74,6 +74,20 @@ export default function InletPage() {
         'Every Inlet installation is backed by our lifetime warranty on parts and labor, installed by factory-trained crews who do this work in the Adirondacks year-round.'
       ]
     },
+    // TODO: swap in a real Inlet project — photos, homeowner first names, scope, and intro copy.
+    featuredProject: {
+      title: 'Featured Inlet Project Coming Soon',
+      location: 'Inlet, NY',
+      intro: [
+        'We are finishing photography on our most recent Inlet installation. Check back shortly for the full before-and-after, or get in touch to talk through your own project.',
+      ],
+      photos: [
+        {
+          src: '/images/projects/inlet/coming-soon.jpg',
+          alt: 'Featured Inlet project photography coming soon',
+        },
+      ],
+    },
     successStories: [
       {
         title: 'Waterfront Cabin Revival',

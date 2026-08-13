@@ -74,6 +74,20 @@ export default function BoonvillePage() {
         'Every installation comes with our lifetime warranty — coverage that lasts as long as you own the home, because Adirondack weather never really lets up.'
       ]
     },
+    // TODO: swap in a real Boonville project — photos, homeowner first names, scope, and intro copy.
+    featuredProject: {
+      title: 'Featured Boonville Project Coming Soon',
+      location: 'Boonville, NY',
+      intro: [
+        'We are finishing photography on our most recent Boonville installation. Check back shortly for the full before-and-after, or get in touch to talk through your own project.',
+      ],
+      photos: [
+        {
+          src: '/images/projects/boonville/coming-soon.jpg',
+          alt: 'Featured Boonville project photography coming soon',
+        },
+      ],
+    },
     successStories: [
       {
         title: 'Historic Home Gets Modern Comfort',

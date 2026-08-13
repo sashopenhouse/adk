@@ -74,6 +74,24 @@ export default function OldForgePage() {
         'With our lifetime warranty on parts and labor, Old Forge homeowners can close up in the fall knowing the work will still be right when they open up in the spring.'
       ]
     },
+    featuredProject: {
+      title: 'A Dining Room Built Around the View',
+      location: 'Old Forge, NY',
+      homeowner: 'Robert & Marie',
+      scope: ['Double Hung Windows', 'Picture Window', 'Mulled Unit'],
+      intro: [
+        'Robert and Marie wanted their dining room to open onto the back yard instead of looking at it through a divided frame. The answer was a single mulled unit: a wide picture window in the center, flanked by a double hung on each side.',
+        'The fixed center pane keeps the sightline clear across the garden and patio, while the two double hungs still open for cross-breeze on summer evenings. Finished with natural wood interior trim to match the room.',
+      ],
+      photos: [
+        {
+          src: '/images/projects/imundo-old-forge/dining-after.jpg',
+          alt: 'Dining room window wall after installation: a wide center picture window flanked by two grid-pattern double hung windows, framed in natural wood trim and looking out over a back yard and patio',
+          stage: 'After' as const,
+          caption: 'Double hung, picture window, double hung — mulled into one unit',
+        },
+      ],
+    },
     successStories: [
       {
         title: 'Lake House Transformation',
