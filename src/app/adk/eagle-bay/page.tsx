@@ -74,20 +74,8 @@ export default function EagleBayPage() {
         'Every Eagle Bay project includes thorough weather sealing and our lifetime warranty, so a camp an hour from the nearest hardware store stays sound between visits.'
       ]
     },
-    // TODO: swap in a real Eagle Bay project — photos, homeowner first names, scope, and intro copy.
-    featuredProject: {
-      title: 'Featured Eagle Bay Project Coming Soon',
-      location: 'Eagle Bay, NY',
-      intro: [
-        'We are finishing photography on our most recent Eagle Bay installation. Check back shortly for the full before-and-after, or get in touch to talk through your own project.',
-      ],
-      photos: [
-        {
-          src: '/images/projects/eagle-bay/coming-soon.jpg',
-          alt: 'Featured Eagle Bay project photography coming soon',
-        },
-      ],
-    },
+    // No featuredProject yet — the section stays hidden until a real Eagle Bay
+    // job is added here with photos, homeowner first names, scope, and intro copy.
     successStories: [
       {
         title: 'Mountain Retreat Restoration',

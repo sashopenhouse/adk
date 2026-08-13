@@ -80,20 +80,8 @@ export default function HinckleyPage() {
         'With experienced installers and lifetime-backed coverage, you get dependable upgrades that protect both your home and your long-term investment.',
       ],
     },
-    // TODO: swap in a real Hinckley project — photos, homeowner first names, scope, and intro copy.
-    featuredProject: {
-      title: 'Featured Hinckley Project Coming Soon',
-      location: 'Hinckley, NY',
-      intro: [
-        'We are finishing photography on our most recent Hinckley installation. Check back shortly for the full before-and-after, or get in touch to talk through your own project.',
-      ],
-      photos: [
-        {
-          src: '/images/projects/hinckley/coming-soon.jpg',
-          alt: 'Featured Hinckley project photography coming soon',
-        },
-      ],
-    },
+    // No featuredProject yet — the section stays hidden until a real Hinckley
+    // job is added here with photos, homeowner first names, scope, and intro copy.
     successStories: [
       {
         title: 'Four-Season Exterior Upgrade',
