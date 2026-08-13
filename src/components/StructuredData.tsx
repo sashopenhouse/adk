@@ -15,12 +15,12 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
     "@type": "LocalBusiness",
     "@id": `${baseUrl}#business`,
     "name": "New York Sash",
-    "description": "We protect your property year-round, even when you're away. Professional property protection services for Adirondack homes including weatherproof windows, moisture-resistant siding, secure doors, and protected bathrooms.",
+    "description": "Replacement windows, siding, entry and patio doors, and one-day bathroom remodels for Adirondack homes and camps. Factory-trained installers, lifetime-backed workmanship.",
     "url": baseUrl,
     "telephone": "+1-315-624-7344",
     "email": "info@newyorksash.com",
     "foundingDate": "1989",
-    "slogan": "We protect your property year-round, even when you're away.",
+    "slogan": "Windows, baths, siding and doors, installed right the first time.",
     "logo": `${baseUrl}/images/ny-sash-logo.png`,
     "image": `${baseUrl}/images/adk-landscape-hero.jpg`,
     "priceRange": "$$",
@@ -95,43 +95,43 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
           "@type": "Person", 
           "name": "Sarah Henderson"
         },
-        "reviewBody": "Excellent property protection service. Our Adirondack home stays secure even when we're away for months. The lifetime warranty gives us complete peace of mind."
+        "reviewBody": "Excellent work from start to finish. Our Adirondack home is more comfortable year-round and the lifetime warranty gives us real peace of mind."
       }
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Property Protection Services",
+      "name": "Home Improvement Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Weatherproof Window Installation",
-            "description": "Energy-efficient replacement windows with advanced weather sealing for year-round property protection."
+            "name": "Replacement Window Installation",
+            "description": "Energy-efficient replacement windows with advanced weather sealing for year-round comfort and lower energy bills."
           }
         },
         {
           "@type": "Offer", 
           "itemOffered": {
             "@type": "Service",
-            "name": "Moisture-Protected Bathroom Remodeling", 
-            "description": "One-day bathroom installations using moisture-barrier technology for long-term protection."
+            "name": "One-Day Bathroom Remodeling", 
+            "description": "Bathroom installations completed in a single day using moisture-resistant materials built to last."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Storm-Resistant Siding Installation",
-            "description": "Premium siding systems engineered to protect against extreme weather and seasonal elements."
+            "name": "Vinyl Siding Installation",
+            "description": "Low-maintenance siding engineered to handle extreme weather and seasonal exposure."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service", 
-            "name": "Security Door Installation",
-            "description": "High-security doors designed to protect properties during extended absences."
+            "name": "Entry & Patio Door Installation",
+            "description": "Solid entry and patio doors that seal tight and stay true through Adirondack seasons."
           }
         }
       ]
@@ -142,8 +142,8 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Adirondack Property Protection Services",
-    "description": "Comprehensive year-round property protection for Adirondack homes. Weatherproof windows, moisture-resistant bathrooms, storm-grade siding, and security doors.",
+    "name": "Adirondack Window, Siding, Bath & Door Installation",
+    "description": "Replacement windows, one-day bathroom remodels, siding, and entry doors for Adirondack homes and camps.",
     "provider": {
       "@id": `${baseUrl}#business`
     },
@@ -179,24 +179,24 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Property Protection Services",
+      "name": "Home Improvement Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Weather Shield Windows",
+            "name": "Replacement Windows",
             "category": "Window Installation",
-            "description": "Custom replacement windows with advanced weather sealing for North Country protection."
+            "description": "Custom replacement windows with advanced weather sealing for North Country homes."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service", 
-            "name": "Humidity Protected Bathrooms",
+            "name": "One-Day Bathrooms",
             "category": "Bathroom Remodeling",
-            "description": "One-day moisture-resistant bathroom installations for vacation homes." 
+            "description": "One-day moisture-resistant bathroom installations for homes and camps." 
           }
         }
       ]
@@ -210,10 +210,10 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How do you protect my Adirondack property when I'm away?",
+        "name": "Can you work on a camp that sits empty part of the year?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We install comprehensive protection systems including weatherproof windows, moisture-sealed bathrooms, storm-resistant siding, and security doors. Our systems are designed to protect your property through every season, whether you're there or miles away."
+          "text": "Yes. A lot of our Adirondack work is on seasonal camps. We install replacement windows, bathrooms, siding, and entry doors built to stay sound through months of vacancy, so the place opens up ready in the spring."
         }
       },
       {
@@ -221,15 +221,15 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
         "name": "What areas in the Adirondacks do you serve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We provide property protection services throughout the Adirondack region, including Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley. Our factory-trained specialists understand the unique challenges of Adirondack weather."
+          "text": "We install throughout the Adirondack region, including Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley. Our factory-trained crews know what Adirondack weather does to a house."
         }
       },
       {
         "@type": "Question",
-        "name": "Do you offer warranties on your protection systems?",
+        "name": "Do you offer a warranty on your work?",
         "acceptedAnswer": {
           "@type": "Answer", 
-          "text": "Yes, every protection system we install comes with our comprehensive lifetime warranty covering both parts and labor. This gives you complete peace of mind for your property investment."
+          "text": "Yes. Every installation comes with our lifetime warranty covering both parts and labor, for as long as you own the home."
         }
       },
       {
@@ -237,7 +237,7 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
         "name": "Can you work on vacation homes and seasonal properties?", 
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Absolutely. We specialize in vacation homes and seasonal properties. Our protection systems are specifically designed to safeguard properties during extended vacancy periods and extreme weather exposure."
+          "text": "Absolutely. We do a great deal of work on vacation homes and seasonal camps, and we plan each installation around long stretches of vacancy and hard weather exposure."
         }
       }
     ]
@@ -263,7 +263,7 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
       {
         "@type": "ListItem",
         "position": 3, 
-        "name": `${townName} Property Protection`,
+        "name": `${townName} Home Improvement`,
         "item": `${baseUrl}/adk/${townSlug}`
       }
     ]
@@ -304,15 +304,15 @@ export default function StructuredData({ type, townName, townSlug }: StructuredD
       "@type": "QuantitativeValue", 
       "value": "100"
     },
-    "slogan": "We protect your property year-round, even when you're away.",
+    "slogan": "Windows, baths, siding and doors, installed right the first time.",
     "knowsAbout": [
-      "Property Protection",
+      "Home Improvement",
       "Window Installation", 
       "Bathroom Remodeling",
       "Siding Installation",
       "Door Installation",
       "Adirondack Homes",
-      "Vacation Property Security"
+      "Seasonal Camp Renovation"
     ]
   };
 

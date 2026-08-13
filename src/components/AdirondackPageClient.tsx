@@ -501,14 +501,14 @@ export default function AdirondackPageClient() {
     {
       name: 'Piseco',
       slug: 'piseco',
-      tagline: 'Year-Round Property Protection',
+      tagline: 'Windows & Baths for Adirondack Camps',
       description: 'Complete weatherproof solutions for seasonal and full-time homes: windows, bathrooms, siding, and doors.',
       image: '/images/piseco-image.jpeg'
     },
     {
       name: 'Hinckley',
       slug: 'hinckley',
-      tagline: 'Four-Season Home Defense',
+      tagline: 'Four-Season Home Upgrades',
       description: 'Durable window, bathroom, siding, and door upgrades built for Adirondack climate and comfort.',
       image: '/images/hinckley-image.jpeg'
     }
@@ -566,12 +566,12 @@ export default function AdirondackPageClient() {
           </h1>
           
           <p className="body-serif text-xl md:text-2xl text-creamy-white max-w-3xl mx-auto mb-8" style={{textShadow: '0 0 15px rgba(0,0,0,0.9), 0 2px 8px rgba(0,0,0,0.8)'}}>
-            We protect your property year-round, even when you're away.
+            Replacement windows, baths, siding and doors for Adirondack homes and camps.
           </p>
           
           <p className="body-serif text-lg md:text-xl text-creamy-white/90 max-w-4xl mx-auto mb-12" style={{textShadow: '0 0 10px rgba(0,0,0,0.8)'}}>
             {linkifyServices(
-              'From weatherproof windows and moisture-resistant siding to secure doors and protected bathrooms, our 35+ years of expertise ensures your Adirondack retreat stays safe and sound in every season.',
+              'From replacement windows and low-maintenance siding to entry doors and one-day bathroom remodels, our 35+ years of experience keeps your Adirondack retreat comfortable and sound in every season.',
               'home-hero'
             )}
           </p>
@@ -604,8 +604,8 @@ export default function AdirondackPageClient() {
               Towns We Serve
             </h2>
             <p className="fade-in-text body-serif text-xl text-soft-gray max-w-3xl mx-auto">
-              Protecting Adirondack properties from mountains to lakes. Our factory-trained professionals deliver weatherproof solutions 
-              in Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley - keeping your home secure whether you're there or miles away.
+              Remodeling Adirondack homes from the mountains to the lakes. Our factory-trained crews install windows, baths, siding and doors 
+              in Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley — work that holds up whether you're there daily or a few weeks a year.
             </p>
           </div>
 
@@ -654,13 +654,13 @@ export default function AdirondackPageClient() {
         <div className="max-w-6xl mx-auto">
           <div className="content-section text-center mb-20">
             <h2 className="fade-in-text section-header heading-primary text-5xl md:text-6xl text-charcoal mb-8">
-              Total Property Protection for Adirondack Homes
+              Complete Home Improvement for Adirondack Properties
               <div className="header-underline h-1 bg-gradient-to-r from-warm-tan to-accent-gold mx-auto mt-4 rounded-full w-24"></div>
             </h2>
             <p className="fade-in-text body-serif text-xl text-soft-gray max-w-4xl mx-auto leading-relaxed">
-              Your Adirondack retreat faces unique challenges - from harsh winters to seasonal humidity. 
-              For 35+ years, we've perfected protection systems that safeguard your investment, 
-              whether you're enjoying your getaway or back home in the city.
+              Your Adirondack retreat faces a lot — hard winters, seasonal humidity, and months of sitting empty. 
+              For 35+ years we've installed windows, baths, siding and doors built for exactly that, 
+              whether you're up for the season or back home in the city.
             </p>
           </div>
 
@@ -681,10 +681,10 @@ export default function AdirondackPageClient() {
                 </span>
                 <span className="text-4xl font-bold text-warm-tan" style={{ lineHeight: 1, marginTop: '-15px' }}>+</span>
               </div>
-              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Years Protecting Properties</h3>
+              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Years in the Adirondacks</h3>
               <p className="fade-in-text body-serif text-soft-gray">
-                Since 1989, we've been safeguarding homes through every season. Our factory-trained installers 
-                understand how to protect your property against Central NY winters and Adirondack extremes.
+                Since 1989, we've been improving homes through every season. Our factory-trained installers 
+                know what Central NY winters and Adirondack extremes do to a house.
               </p>
             </div>
 
@@ -692,10 +692,10 @@ export default function AdirondackPageClient() {
               <div className="feature-icon floating-icon w-24 h-24 bg-warm-tan/10 rounded-full flex items-center justify-center mx-auto mb-6">
                 <span className="text-5xl font-bold text-warm-tan" style={{ lineHeight: 1, marginTop: '-4px' }}>∞</span>
               </div>
-              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Lifetime Protection Promise</h3>
+              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Lifetime Warranty Promise</h3>
               <p className="fade-in-text body-serif text-soft-gray">
-                Your peace of mind is guaranteed. Every weatherproofing solution we install comes with 
-                comprehensive lifetime warranty coverage - protecting your investment for years to come.
+                Your peace of mind is guaranteed. Every installation we complete comes with 
+                comprehensive lifetime warranty coverage on parts and labor, for as long as you own the home.
               </p>
             </div>
 
@@ -703,10 +703,10 @@ export default function AdirondackPageClient() {
               <div className="feature-icon floating-icon w-24 h-24 bg-warm-tan/10 rounded-full flex items-center justify-center mx-auto mb-6">
                 <span className="text-4xl font-bold text-warm-tan" style={{ lineHeight: 1 }}>★</span>
               </div>
-              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Trusted Protection Team</h3>
+              <h3 className="fade-in-text scroll-heading heading-primary text-2xl text-charcoal mb-4">Our Own Crews, Always</h3>
               <p className="fade-in-text body-serif text-soft-gray">
-                No subcontractors, ever. Our own factory-trained security specialists ensure every 
-                installation creates an impenetrable barrier against the elements year-round.
+                No subcontractors, ever. Our own factory-trained installers handle every 
+                job start to finish, so the work is sealed tight and finished clean.
               </p>
             </div>
           </div>

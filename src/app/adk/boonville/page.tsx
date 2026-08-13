@@ -5,10 +5,10 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Boonville Property Protection',
+  title: 'Boonville Replacement Windows & Home Remodeling',
   description:
-    'Boonville property protection year-round, even when you\'re away. Weatherproof windows, storm siding, secure doors, moisture-resistant baths. 35+ years.',
-  keywords: 'Boonville property protection, North Country property security, Boonville window installation, weatherproof windows Boonville, storm siding Boonville NY, secure doors Boonville, moisture resistant bathrooms, seasonal property protection, Adirondack gateway security, Boonville home improvement',
+    'Replacement windows, bathroom remodels, siding, and entry doors for Boonville, NY homes. Built for North Country weather. 35+ years, lifetime-backed.',
+  keywords: 'Boonville NY replacement windows, Boonville bathroom remodel, Boonville siding installation, entry doors Boonville NY, North Country window company, Boonville home improvement, Adirondack window replacement',
   alternates: {
     canonical: '/adk/boonville',
   },
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     'max-video-preview': -1,
   },
   openGraph: {
-    title: 'Boonville Property Protection Services | New York Sash North Country Division',
+    title: 'Boonville Replacement Windows, Baths, Siding & Doors | New York Sash',
     description:
-      'Protecting North Country properties year-round. Professional weatherproofing services in Boonville, NY - windows, bathrooms, siding, doors with lifetime warranty.',
+      'Replacement windows, one-day bathroom remodels, siding, and entry doors in Boonville, NY, backed by a lifetime warranty.',
     url: '/adk/boonville',
     siteName: 'New York Sash - Adirondack Division',
     images: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         url: '/images/AdobeStock_301479907.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Boonville property protection services - weatherproof windows, storm siding, secure doors by New York Sash',
+        alt: 'New York Sash replacement windows, siding, and door installation in Boonville, NY',
         type: 'image/jpeg',
       },
     ],
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Boonville Property Protection | New York Sash',
-    description: 'North Country property protection in Boonville, NY - weatherproof windows, storm siding, security systems.',
+    title: 'Boonville Replacement Windows & Baths | New York Sash',
+    description: 'Replacement windows, bathroom remodels, siding, and entry doors in Boonville, NY.',
     images: ['/images/AdobeStock_301479907.jpeg'],
     creator: '@NewYorkSash',
   },
@@ -49,29 +49,29 @@ export const metadata: Metadata = {
 export default function BoonvillePage() {
   const boonvilleData = {
     name: 'Boonville',
-    tagline: 'Protecting North Country Properties',
+    tagline: 'Windows, Baths & Exteriors Built for North Country Winters',
     heroImage: '/images/AdobeStock_301479907.jpeg',
-    description: 'We protect your North Country property year-round, even when you\'re away. Complete weatherproofing services: windows, bathrooms, siding, and doors.',
+    description: 'We install replacement windows, bathroom remodels, siding, and entry doors for Boonville homes — built to handle North Country winters.',
     highlights: [
       {
-        title: 'Weather-Shield Windows',
-        description: 'Custom replacement windows that protect against North Country winters while lowering energy costs and increasing comfort.'
+        title: 'Energy-Efficient Replacement Windows',
+        description: 'Custom replacement windows that cut drafts and lower energy costs through North Country winters, with a seal built to last.'
       },
       {
-        title: 'Moisture-Protected Bathrooms',
-        description: 'Transform your bathroom in one day with moisture-resistant materials that guard against humidity and temperature fluctuations.'
+        title: 'One-Day Bathroom Remodels',
+        description: 'Transform your bathroom in a single day with moisture-resistant materials made for humidity and temperature swings.'
       },
       {
-        title: 'Armor-Grade Siding & Secure Doors',
-        description: 'Premium exterior protection systems including impact-resistant siding and security doors designed for North Country conditions.'
+        title: 'Durable Siding & Entry Doors',
+        description: 'Low-maintenance siding and solid entry doors chosen to stand up to ice, snow, and summer storms without constant upkeep.'
       }
     ],
     targetContent: {
-      title: 'Boonville: Your First Line of Defense Against Adirondack Elements',
+      title: 'Boonville: Home Improvement Built for the North Country',
       content: [
-        'As your gateway to the Adirondacks, Boonville properties face unique protection challenges. We safeguard your investment with comprehensive weatherproofing: windows that seal out winter winds, bathrooms protected from seasonal humidity, and exterior barriers that defend against ice, snow, and summer storms.',
-        'Our factory-trained protection specialists understand that North Country homes need more than standard installation - they need fortress-level defense systems. Whether you\'re away for the season or just at work, your property stays secure against the elements.',
-        'Every protection system we install comes with our lifetime warranty because when you\'re defending against Adirondack weather patterns, you need guaranteed coverage that lasts as long as your property ownership.'
+        'As the gateway to the Adirondacks, Boonville homes take a beating from the weather. We install windows that seal out winter winds, bathrooms finished in materials that shrug off seasonal humidity, and siding that handles ice, snow, and summer storms.',
+        'Our factory-trained installers know North Country homes need more than a standard install. We take the time to get the fit and the flashing right, so the work holds up season after season.',
+        'Every installation comes with our lifetime warranty — coverage that lasts as long as you own the home, because Adirondack weather never really lets up.'
       ]
     },
     successStories: [
@@ -96,17 +96,17 @@ export default function BoonvillePage() {
       {
         title: 'North Country Gateway',
         description: 'Boonville sits at the perfect crossroads - close enough to Utica for convenience, but surrounded by Adirondack beauty.',
-        connection: 'We design protection systems that secure homes during both occupied and unoccupied periods.'
+        connection: 'We install work that holds up whether the house is lived in daily or closed up for a stretch.'
       },
       {
         title: 'Four-Season Living',
         description: 'From summer festivals to winter sports, Boonville residents live actively year-round in challenging weather.',
-        connection: 'Our weatherproofing systems are engineered to protect your property through extreme temperature swings from -20°F to 90°F.'
+        connection: 'Our products and sealing methods are rated for the full North Country range, from -20°F to 90°F.'
       },
       {
         title: 'Historic Character',
         description: 'Many Boonville homes have incredible character and architectural details worth preserving.',
-        connection: 'We specialize in protective upgrades that preserve character while adding modern security and weather resistance.'
+        connection: 'We handle upgrades that keep a home' + "'" + 's original character while bringing its performance up to date.'
       }
     ]
   };

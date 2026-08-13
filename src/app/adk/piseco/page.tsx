@@ -5,11 +5,11 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Piseco Property Protection',
+  title: 'Piseco Replacement Windows, Baths & Siding',
   description:
-    'Piseco property protection year-round, even when you\'re away. Weatherproof windows, moisture-resistant baths, durable siding, secure doors. 35+ years.',
+    'Replacement windows, one-day bathroom remodels, siding, and entry doors for Piseco, NY camps and year-round homes. 35+ years, lifetime-backed.',
   keywords:
-    'Piseco property protection, Piseco NY windows, Piseco bathroom remodel, seasonal home protection Adirondacks, Piseco siding installation, secure doors Piseco, lake property weatherproofing',
+    'Piseco NY replacement windows, Piseco bathroom remodel, Piseco siding installation, entry doors Piseco NY, Piseco Lake camp windows, Adirondack camp window replacement, Speculator NY windows',
   alternates: {
     canonical: '/adk/piseco',
   },
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     'max-video-preview': -1,
   },
   openGraph: {
-    title: 'Piseco Property Protection Services | New York Sash',
+    title: 'Piseco Replacement Windows, Baths, Siding & Doors | New York Sash',
     description:
-      'Protecting Piseco properties year-round with weatherproof windows, moisture-resistant bathrooms, siding, and secure doors.',
+      'Replacement windows, one-day bathroom remodels, siding, and entry doors for Piseco, NY camps and homes.',
     url: '/adk/piseco',
     siteName: 'New York Sash - Adirondack Division',
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: '/images/piseco-image.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Piseco property protection services by New York Sash',
+        alt: 'New York Sash replacement windows and home improvement services in Piseco, NY',
         type: 'image/jpeg',
       },
     ],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Piseco Property Protection | New York Sash',
+    title: 'Piseco Replacement Windows & Baths | New York Sash',
     description:
-      'Year-round property protection in Piseco, NY for windows, bathrooms, siding, and doors.',
+      'Replacement windows, bathroom remodels, siding, and entry doors in Piseco, NY.',
     images: ['/images/piseco-image.jpeg'],
     creator: '@NewYorkSash',
   },
@@ -51,10 +51,10 @@ export const metadata: Metadata = {
 export default function PisecoPage() {
   const pisecoData = {
     name: 'Piseco',
-    tagline: 'Year-Round Protection for Adirondack Retreats',
+    tagline: 'Replacement Windows & Baths for Adirondack Camps',
     heroImage: '/images/piseco-image.jpeg',
     description:
-      'We protect your Piseco property through every season with weather-ready windows, moisture-resistant bathrooms, durable siding, and secure doors.',
+      'We install replacement windows, bathroom remodels, siding, and entry doors for Piseco camps and year-round homes.',
     highlights: [
       {
         title: 'Weather-Ready Window Systems',
@@ -67,17 +67,17 @@ export default function PisecoPage() {
           'Fast, durable bathroom remodel solutions built to handle seasonal humidity and temperature swings common in Adirondack homes.',
       },
       {
-        title: 'Complete Exterior Defense',
+        title: 'Siding & Entry Doors',
         description:
-          'Siding and door systems engineered for mountain weather, helping secure your investment whether occupied or seasonal.',
+          'Siding and entry doors built for mountain weather, whether the camp is lived in year-round or opened up a few weeks a season.',
       },
     ],
     targetContent: {
-      title: 'Piseco: Protecting Seasonal and Year-Round Homes',
+      title: 'Piseco: Remodeling for Seasonal and Year-Round Homes',
       content: [
-        'Piseco properties face constant pressure from changing mountain weather, long winters, and seasonal vacancy. We build complete protection systems that keep your home secure in every condition.',
+        'Piseco homes take on changing mountain weather, long winters, and months of sitting empty. We install work that holds up through all of it.',
         'From weather-sealed windows to moisture-managed bathrooms, and from durable siding to secure entry systems, every installation is designed to reduce maintenance risk and preserve long-term property value.',
-        'Our factory-trained teams deliver clean, reliable installs backed by lifetime protection coverage so your Piseco home stays ready for every return trip.',
+        'Our factory-trained crews deliver clean, reliable installs backed by a lifetime warranty, so your Piseco camp is ready every time you come back up.',
       ],
     },
     successStories: [

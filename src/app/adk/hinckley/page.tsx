@@ -5,11 +5,11 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Hinckley Property Protection',
+  title: 'Hinckley Replacement Windows & Bathroom Remodeling',
   description:
-    'Hinckley property protection year-round, even when you\'re away. High-performance windows, moisture-resistant baths, protective siding, secure doors.',
+    'Replacement windows, one-day bathroom remodels, siding, and entry doors for Hinckley, NY homes and reservoir camps. 35+ years, lifetime-backed.',
   keywords:
-    'Hinckley property protection, Hinckley NY windows, Hinckley bathroom remodel, weatherproof siding Hinckley, secure entry doors Hinckley, Adirondack seasonal home protection',
+    'Hinckley NY replacement windows, Hinckley bathroom remodel, Hinckley siding installation, entry doors Hinckley NY, Hinckley Reservoir camp windows, Adirondack window company',
   alternates: {
     canonical: '/adk/hinckley',
   },
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     'max-video-preview': -1,
   },
   openGraph: {
-    title: 'Hinckley Property Protection Services | New York Sash',
+    title: 'Hinckley Replacement Windows, Baths, Siding & Doors | New York Sash',
     description:
-      'Protecting Hinckley properties year-round with windows, bathrooms, siding, and secure doors.',
+      'Replacement windows, one-day bathroom remodels, siding, and entry doors in Hinckley, NY.',
     url: '/adk/hinckley',
     siteName: 'New York Sash - Adirondack Division',
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: '/images/hinckley-image.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Hinckley property protection services by New York Sash',
+        alt: 'New York Sash replacement windows and home improvement services in Hinckley, NY',
         type: 'image/jpeg',
       },
     ],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Hinckley Property Protection | New York Sash',
+    title: 'Hinckley Replacement Windows & Baths | New York Sash',
     description:
-      'Year-round property protection in Hinckley, NY for windows, bathrooms, siding, and doors.',
+      'Replacement windows, bathroom remodels, siding, and entry doors in Hinckley, NY.',
     images: ['/images/hinckley-image.jpeg'],
     creator: '@NewYorkSash',
   },
@@ -51,13 +51,13 @@ export const metadata: Metadata = {
 export default function HinckleyPage() {
   const hinckleyData = {
     name: 'Hinckley',
-    tagline: 'Reliable Protection for Every Season',
+    tagline: 'Windows, Baths & Exteriors for Every Season',
     heroImage: '/images/hinckley-image.jpeg',
     description:
-      'We protect your Hinckley home with complete weatherproofing solutions: replacement windows, bathroom upgrades, exterior siding, and secure doors.',
+      'We install replacement windows, bathroom remodels, exterior siding, and entry doors for Hinckley homes and reservoir camps.',
     highlights: [
       {
-        title: 'Energy-Efficient Window Protection',
+        title: 'Energy-Efficient Replacement Windows',
         description:
           'High-performance windows help control heat loss, reduce drafts, and improve comfort in tough winter conditions.',
       },
@@ -67,15 +67,15 @@ export default function HinckleyPage() {
           'Moisture-resistant materials and one-day installation options create bathrooms built for heavy use and long-term reliability.',
       },
       {
-        title: 'Siding and Door Security Upgrades',
+        title: 'Siding & Entry Door Upgrades',
         description:
-          'Protective siding and reinforced entry systems add weather resistance and security for year-round peace of mind.',
+          'Durable siding and solid entry doors add weather resistance and curb appeal, with less upkeep year to year.',
       },
     ],
     targetContent: {
-      title: 'Hinckley: Smart Protection for Adirondack Homes',
+      title: 'Hinckley: Practical Upgrades for Adirondack Homes',
       content: [
-        'Hinckley homeowners need systems that perform across long winters, wet springs, and summer storms. We install complete protection packages that work together to defend your property all year.',
+        'Hinckley homeowners need work that performs across long winters, wet springs, and summer storms. We install complete packages that work together all year.',
         'Every project is tailored to your home, from windows and bathrooms to siding and doors, with products chosen for durability, comfort, and low maintenance in rugged conditions.',
         'With experienced installers and lifetime-backed coverage, you get dependable upgrades that protect both your home and your long-term investment.',
       ],

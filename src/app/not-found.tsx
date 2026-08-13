@@ -3,8 +3,8 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Page Not Found | New York Sash Adirondack Property Protection',
-  description: 'The page you\'re looking for doesn\'t exist. Explore our Adirondack property protection services in Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley.',
+  title: 'Page Not Found | New York Sash Adirondack Division',
+  description: 'The page you\'re looking for doesn\'t exist. Explore our Adirondack window, siding, bath, and door services in Boonville, Old Forge, Inlet, Eagle Bay, Piseco, and Hinckley.',
   robots: {
     index: false,
     follow: true,
@@ -21,7 +21,7 @@ export default function NotFound() {
         </h2>
         <p className="text-lg text-soft-gray mb-8 max-w-xl mx-auto">
           Sorry, we couldn't find the page you're looking for. 
-          Let us help you find our Adirondack property protection services.
+          Let us help you find our Adirondack window, bath, siding, and door services.
         </p>
         
         <div className="space-y-4 mb-8">
@@ -34,31 +34,31 @@ export default function NotFound() {
               className="block p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow border border-oatmeal hover:border-warm-tan"
             >
               <h4 className="font-semibold text-charcoal mb-2">Adirondack Services</h4>
-              <p className="text-sm text-soft-gray">Complete property protection overview</p>
+              <p className="text-sm text-soft-gray">Complete service overview</p>
             </Link>
             
             <Link 
               href="/adk/boonville"
               className="block p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow border border-oatmeal hover:border-warm-tan"
             >
-              <h4 className="font-semibold text-charcoal mb-2">Boonville Protection</h4>
-              <p className="text-sm text-soft-gray">North Country property security</p>
+              <h4 className="font-semibold text-charcoal mb-2">Boonville</h4>
+              <p className="text-sm text-soft-gray">North Country windows, baths &amp; exteriors</p>
             </Link>
             
             <Link 
               href="/adk/old-forge"
               className="block p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow border border-oatmeal hover:border-warm-tan"
             >
-              <h4 className="font-semibold text-charcoal mb-2">Old Forge Protection</h4>
-              <p className="text-sm text-soft-gray">Lakefront property security</p>
+              <h4 className="font-semibold text-charcoal mb-2">Old Forge</h4>
+              <p className="text-sm text-soft-gray">Lakefront windows, siding &amp; baths</p>
             </Link>
             
             <Link 
               href="/adk/inlet"
               className="block p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow border border-oatmeal hover:border-warm-tan"
             >
-              <h4 className="font-semibold text-charcoal mb-2">Inlet Protection</h4>
-              <p className="text-sm text-soft-gray">Luxury property security</p>
+              <h4 className="font-semibold text-charcoal mb-2">Inlet</h4>
+              <p className="text-sm text-soft-gray">Premium windows &amp; bathroom remodeling</p>
             </Link>
           </div>
         </div>

@@ -5,10 +5,10 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Eagle Bay Wilderness Property Protection',
+  title: 'Eagle Bay Replacement Windows & Exteriors',
   description:
-    'Eagle Bay wilderness property protection year-round, even when you\'re away. Extreme-weather windows, armor siding, sealed baths, fortress doors.',
-  keywords: 'Eagle Bay property protection, wilderness property security, remote property protection, Great Camp restoration, Eagle Bay window installation, military grade windows, extreme weather protection, fortress doors, wilderness estate security, helicopter delivery installation',
+    'Replacement windows, siding, entry doors, and bathroom remodels for Eagle Bay, NY camps and year-round homes. Built for deep-woods weather.',
+  keywords: 'Eagle Bay NY replacement windows, Eagle Bay siding installation, Eagle Bay bathroom remodel, entry doors Eagle Bay NY, Adirondack camp windows, remote camp window replacement, Fourth Lake home improvement',
   alternates: {
     canonical: '/adk/eagle-bay',
   },
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     'max-video-preview': -1,
   },
   openGraph: {
-    title: 'Eagle Bay Wilderness Property Protection | New York Sash Remote Specialists',
+    title: 'Eagle Bay Replacement Windows, Siding & Baths | New York Sash',
     description:
-      'Protecting wilderness properties year-round in Eagle Bay, NY. Specialized remote security systems - military-grade windows, fortress installations, extreme weather protection.',
+      'Replacement windows, siding, entry doors, and bathroom remodels for Eagle Bay, NY camps and remote homes.',
     url: '/adk/eagle-bay',
     siteName: 'New York Sash - Adirondack Division',
     images: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         url: '/images/AdobeStock_440321067.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Eagle Bay wilderness property protection - military-grade windows, fortress systems, extreme weather installations',
+        alt: 'New York Sash replacement windows and siding installation in Eagle Bay, NY',
         type: 'image/jpeg',
       },
     ],
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Eagle Bay Wilderness Property Protection | New York Sash',
-    description: 'Remote wilderness property security in Eagle Bay, NY - military-grade protection, extreme weather systems, fortress installations.',
+    title: 'Eagle Bay Replacement Windows & Siding | New York Sash',
+    description: 'Replacement windows, siding, entry doors, and bathroom remodels in Eagle Bay, NY.',
     images: ['/images/AdobeStock_440321067.jpeg'],
     creator: '@NewYorkSash',
   },
@@ -49,29 +49,29 @@ export const metadata: Metadata = {
 export default function EagleBayPage() {
   const eagleBayData = {
     name: 'Eagle Bay',
-    tagline: 'Wilderness Property Fortress Systems',
+    tagline: 'Windows & Exteriors for Remote Adirondack Camps',
     heroImage: '/images/AdobeStock_440321067.jpeg',
-    description: 'We protect your wilderness property year-round, even when you\'re away. Specialized remote defense: reinforced windows, sealed bathrooms, armor-grade siding, and fortress doors.',
+    description: 'We install replacement windows, siding, entry doors, and bathroom remodels for Eagle Bay camps and homes — including sites that take some work to reach.',
     highlights: [
       {
-        title: 'Complete Remote Property Defense',
-        description: 'Full protection arsenal: reinforced windows, sealed bathrooms, armor siding, and fortress doors - all designed for extreme isolation security.'
+        title: 'Windows, Siding, Baths & Doors',
+        description: 'One crew for the whole exterior and the bath — replacement windows, siding, entry doors, and one-day bathroom remodels.'
       },
       {
-        title: 'Custom Wilderness Security Solutions',
-        description: 'Tailored protection systems engineered for unique remote challenges and extreme weather exposure with minimal maintenance access.'
+        title: 'Built for Hard-to-Reach Sites',
+        description: 'We plan around limited access and short weather windows, so a remote camp gets the same clean install as a home in town.'
       },
       {
-        title: 'Maximum Wilderness Durability',
-        description: 'Military-grade products and installations designed to defend remote properties against total isolation, extreme weather, and wildlife exposure.'
+        title: 'Materials That Last in the Woods',
+        description: 'Products chosen for low maintenance and long service life, because nobody wants to make the trip out for touch-ups.'
       }
     ],
     targetContent: {
-      title: 'Eagle Bay: Ultimate Wilderness Property Protection',
+      title: 'Eagle Bay: Remodeling Built for Remote Camps',
       content: [
-        'Eagle Bay represents our most extreme property protection challenges - defending remote wilderness investments where failure isn\'t an option. Our specialized fortress teams create impenetrable defense systems that protect properties during months of complete isolation.',
-        'From hurricane-grade windows that defend wilderness views to bathroom sealing systems resistant to freeze-thaw cycles, Eagle Bay installations must function flawlessly with zero maintenance access. Our protection specialists deliver fortress-level security disguised as luxury amenities.',
-        'Every Eagle Bay defense system includes maximum weatherproofing, extended protection warranties, and detailed emergency protocols - because when you\'re hours from civilization, absolute property security becomes survival-critical.'
+        'Eagle Bay is where our crews work hardest. Camps sit well off the main road and often go months between visits, so the work has to be right the first time — there is no popping back out for a quick fix.',
+        'From windows that frame the woods without leaking heat to bathrooms finished to handle freeze-thaw cycles, every Eagle Bay installation is planned for a place where routine maintenance is not easy to schedule.',
+        'Every Eagle Bay project includes thorough weather sealing and our lifetime warranty, so a camp an hour from the nearest hardware store stays sound between visits.'
       ]
     },
     successStories: [
@@ -96,17 +96,17 @@ export default function EagleBayPage() {
       {
         title: 'Great Camp Heritage',
         description: 'Eagle Bay is home to historic Adirondack Great Camps, requiring specialized restoration expertise.',
-        connection: 'We specialize in protective restoration that preserves historical character while adding fortress-level security and weather defense.'
+        connection: 'We handle restoration work that keeps the original character intact while bringing weather performance up to date.'
       },
       {
         title: 'Premier Location',
         description: 'As one of the most exclusive areas in the Adirondacks, Eagle Bay demands the highest quality craftsmanship.',
-        connection: 'Our premium protection products and meticulous security details meet Eagle Bay\'s luxury fortress standards.'
+        connection: 'Premium product lines and careful trim detail, finished to the standard Eagle Bay camps expect.'
       },
       {
         title: 'Natural Splendor',
         description: 'Surrounded by pristine wilderness and crystal-clear lakes, properties here showcase nature\'s beauty.',
-        connection: 'Our protective windows and security-conscious design maximize natural views while defending against wilderness threats.'
+        connection: 'We size and place windows to make the most of the view while still holding heat through a deep-woods winter.'
       }
     ]
   };

@@ -5,10 +5,10 @@ import TownFAQSchema from '@/components/TownFAQSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Old Forge Lakefront Property Protection',
+  title: 'Old Forge Replacement Windows, Siding & Baths',
   description:
-    'Old Forge lakefront property protection year-round, even when you\'re away. Storm-resistant windows, weather siding, reinforced doors, dry baths.',
-  keywords: 'Old Forge property protection, lakefront property security, Adirondack vacation home protection, Old Forge window installation, storm resistant windows, lake house security, weatherproof siding Old Forge, humidity resistant bathrooms, recreational property protection, Fulton Chain security',
+    'Replacement windows, siding, entry doors, and one-day bathroom remodels for Old Forge, NY homes and lakefront camps. 35+ years, lifetime-backed.',
+  keywords: 'Old Forge NY replacement windows, Old Forge siding installation, Old Forge bathroom remodel, entry doors Old Forge NY, lakefront window replacement, Fulton Chain home improvement, Adirondack camp windows, double hung windows Old Forge',
   alternates: {
     canonical: '/adk/old-forge',
   },
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     'max-video-preview': -1,
   },
   openGraph: {
-    title: 'Old Forge Lakefront Property Protection | New York Sash Adirondack Recreation Division',
+    title: 'Old Forge Replacement Windows, Siding, Baths & Doors | New York Sash',
     description:
-      'Protecting recreational properties year-round in Old Forge, NY. Professional lakefront security systems - storm windows, weather siding, reinforced doors.',
+      'Replacement windows, siding, entry doors, and one-day bathroom remodels for Old Forge, NY homes and lakefront camps.',
     url: '/adk/old-forge',
     siteName: 'New York Sash - Adirondack Division',
     images: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         url: '/images/AdobeStock_342902991.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Old Forge lakefront property protection - storm windows, weather siding, secured doors for vacation homes',
+        alt: 'New York Sash replacement windows and siding installation in Old Forge, NY',
         type: 'image/jpeg',
       },
     ],
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Old Forge Lakefront Property Protection | New York Sash',
-    description: 'Recreational property protection in Old Forge, NY - storm windows, weather siding, lakefront security systems.',
+    title: 'Old Forge Replacement Windows & Siding | New York Sash',
+    description: 'Replacement windows, siding, entry doors, and bathroom remodels in Old Forge, NY.',
     images: ['/images/AdobeStock_342902991.jpeg'],
     creator: '@NewYorkSash',
   },
@@ -49,29 +49,29 @@ export const metadata: Metadata = {
 export default function OldForgePage() {
   const oldForgeData = {
     name: 'Old Forge',
-    tagline: 'Lakefront Property Protection',
+    tagline: 'Windows, Siding & Baths for Lakefront Camps',
     heroImage: '/images/AdobeStock_342902991.jpeg',
-    description: 'We protect your lakefront property year-round, even when you\'re away. Comprehensive security: weather-resistant windows, moisture-proof bathrooms, protective siding, and secure doors.',
+    description: 'We install replacement windows, siding, entry doors, and one-day bathroom remodels for Old Forge homes and lakefront camps.',
     highlights: [
       {
-        title: 'Lakefront Window Protection',
-        description: 'Energy-efficient replacement windows with advanced weather sealing designed to protect lakefront properties while enhancing views.'
+        title: 'Windows That Hold the View',
+        description: 'Energy-efficient replacement windows sized and sealed to open up a lakefront room without giving up warmth in January.'
       },
       {
-        title: 'Humidity-Resistant Bathrooms',
-        description: 'One-day bathroom installations using moisture-barrier technology perfect for lakefront humidity and vacation home use.'
+        title: 'One-Day Bathroom Remodels',
+        description: 'Bathroom installations finished in a single day using moisture-resistant materials suited to lakefront humidity and seasonal use.'
       },
       {
-        title: 'Storm-Proof Exterior Systems',
-        description: 'Premium siding and reinforced doors engineered to withstand mountain weather, lake effect storms, and seasonal property abandonment.'
+        title: 'Siding & Entry Doors',
+        description: 'Low-maintenance siding and solid entry doors built for mountain weather, lake effect snow, and long stretches between visits.'
       }
     ],
     targetContent: {
-      title: 'Old Forge: Defending Your Adirondack Recreation Investment',
+      title: 'Old Forge: Remodeling Built for Lake Country',
       content: [
-        'Old Forge\'s position as the heart of Adirondack recreation means your property faces unique exposure - from heavy seasonal use to extended vacancy periods. We create comprehensive protection systems that safeguard your investment whether you\'re hosting summer guests or your property sits empty through winter.',
-        'Our lakefront security specialists install windows that resist ice damage, bathrooms sealed against humidity extremes, siding that deflects mountain storms, and doors that maintain security during off-season months. Every system works together to protect your property 24/7.',
-        'With our lifetime protection guarantee, Old Forge property owners gain peace of mind knowing their recreational retreat is defended against every seasonal challenge the Adirondacks can deliver.'
+        'Old Forge sits at the heart of Adirondack recreation, and its homes live two lives — full of guests all summer, then quiet through the winter. We build for both, so the house handles a crowd in July and sits sound in February.',
+        'That means windows that stand up to ice, bathrooms sealed against humidity swings, siding that sheds mountain storms, and entry doors that still shut true after a hard winter.',
+        'With our lifetime warranty on parts and labor, Old Forge homeowners can close up in the fall knowing the work will still be right when they open up in the spring.'
       ]
     },
     successStories: [
@@ -96,17 +96,17 @@ export default function OldForgePage() {
       {
         title: 'Tourist Town Living',
         description: 'Old Forge balances year-round residents with seasonal visitors, creating unique home improvement needs.',
-        connection: 'We design protection solutions that secure homes for both daily residents and visiting guests.'
+        connection: 'We build for both patterns of use — a full-time household and a camp full of summer guests.'
       },
       {
         title: 'Extreme Weather',
         description: 'From summer heat to some of New York\'s coldest winters, Old Forge sees it all.',
-        connection: 'Our protection systems are tested for temperature extremes - defending your property through every Adirondack season.'
+        connection: 'Our products are rated for temperature extremes, so they perform through every Adirondack season.'
       },
       {
         title: 'Lake & Mountain Views',
         description: 'Many homes have stunning natural views that deserve the right windows to frame them.',
-        connection: 'We specialize in protective windows that maximize stunning views while maintaining security and energy efficiency.'
+        connection: 'We size windows to make the most of a view without giving up energy efficiency.'
       }
     ]
   };

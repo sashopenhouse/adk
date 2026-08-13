@@ -13,10 +13,10 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do you protect Boonville properties during harsh North Country winters?",
+          "name": "How do your windows hold up in harsh North Country winters?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We install weatherproof windows with advanced sealing, storm-resistant siding, and secure doors designed for temperatures from -20°F to 90°F. Our protection systems keep your Boonville property secure whether you're there or away for the season."
+            "text": "We install replacement windows with advanced sealing, durable siding, and solid entry doors rated for temperatures from -20°F to 90°F. The work holds up whether you are in the house daily or away for the season."
           }
         },
         {
@@ -24,15 +24,15 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "Do you service vacation homes in the Boonville area?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, we specialize in vacation home and seasonal property protection. Our systems are designed to protect your property during extended absences with moisture-resistant bathrooms and secure exterior barriers."
+            "text": "Yes. We do a lot of work on vacation homes and seasonal camps, including moisture-resistant bathroom remodels and exterior siding planned around long absences."
           }
         },
         {
           "@type": "Question",
-          "name": "What makes your bathroom remodels moisture-protected?",
+          "name": "What makes your bathroom remodels moisture-resistant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We use moisture-barrier technology and humidity-resistant materials that protect against North Country seasonal humidity changes. Our one-day installations guard against temperature fluctuations year-round."
+            "text": "We use moisture-barrier materials chosen for North Country humidity swings. Our one-day bathroom installations are built to handle temperature changes year-round."
           }
         }
       ]
@@ -43,10 +43,10 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do you protect lakefront properties in Old Forge?",
+          "name": "What do you install on lakefront homes in Old Forge?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We install storm-resistant windows, humidity-proof bathrooms, and weather-grade siding specifically designed for lakefront exposure. Our systems protect against ice damage, lake effect storms, and seasonal humidity extremes."
+            "text": "Replacement windows, humidity-resistant bathrooms, and weather-grade siding chosen for lakefront exposure — built to handle ice, lake effect storms, and seasonal humidity."
           }
         },
         {
@@ -54,15 +54,15 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "Can you work on recreational properties with heavy seasonal use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. We specialize in recreational properties that need to handle both heavy guest use in summer and complete vacancy in winter. Our protection systems are designed for this unique usage pattern."
+            "text": "Absolutely. Plenty of Old Forge homes host a crowd all summer and sit empty all winter, and we plan the work around that pattern."
           }
         },
         {
           "@type": "Question",
-          "name": "Do your windows maximize lake views while providing protection?",
+          "name": "Can you fit larger windows to open up a lake view?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, our protective windows are designed to maximize stunning lake views while maintaining security and energy efficiency. You get unobstructed views with complete weather protection."
+            "text": "Yes. We size and place replacement windows to open up a lake view without giving up energy efficiency — picture windows and mulled units are a common choice here."
           }
         }
       ]
@@ -73,26 +73,26 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What luxury protection services do you offer in Inlet?",
+          "name": "What services do you offer in Inlet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We provide premium property security including impact-resistant windows, waterproof luxury bathrooms, premium protective siding, and high-security doors. All systems maintain aesthetic excellence while providing fortress-level protection."
+            "text": "Replacement windows, waterproof bathroom remodels, premium siding, and entry doors. We work in premium product lines and take care with the trim detail so the finish suits the house."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you protect high-value properties during extended absences?",
+          "name": "How do you plan work around a home that sits empty for months?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our integrated protection projects combine all security systems for ultimate peace of mind. We create invisible security that looks like luxury amenities but provides maximum protection during vacancy periods."
+            "text": "We combine windows, siding, doors, and baths into one scheduled project so the house is not torn up for months, and we seal everything to sit sound through a long vacancy."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you offer whole-property security upgrades?",
+          "name": "Do you handle whole-home projects?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, we specialize in comprehensive security upgrades combining windows, bathrooms, siding, and doors into integrated protection systems for luxury lakefront properties."
+            "text": "Yes. We regularly combine windows, bathrooms, siding, and doors into a single project on one schedule for lakefront homes."
           }
         }
       ]
@@ -106,15 +106,15 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "How do you handle installations in remote Eagle Bay locations?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We provide specialized remote installations including helicopter delivery for extreme locations. Our wilderness specialists create fortress-level protection for properties miles from civilization."
+            "text": "We plan around limited access and short weather windows. Our crews regularly install at camps well off the main road, and we stage materials so the job gets done in one trip."
           }
         },
         {
           "@type": "Question",
-          "name": "Can you restore Great Camps while adding modern protection?",
+          "name": "Can you update an older camp without losing its character?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, we specialize in protective restoration that preserves historical character while adding fortress-level security and weather defense. We balance authenticity with modern performance."
+            "text": "Yes. We handle restoration work that keeps the original look intact while bringing weather performance and energy efficiency up to date."
           }
         },
         {
@@ -122,7 +122,7 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "What makes your Eagle Bay installations different?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every Eagle Bay defense system includes maximum weatherproofing, extended protection warranties, and detailed emergency protocols. We design for survival-critical property security in extreme isolation."
+            "text": "Every Eagle Bay project includes thorough weather sealing and our lifetime warranty. We plan carefully for remote sites where a return trip for a small fix is not practical."
           }
         }
       ]
@@ -136,15 +136,15 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "Do you work on seasonal homes in Piseco?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We regularly install windows, bathrooms, siding, and doors for seasonal Piseco properties. Our systems are designed to protect homes during both occupied and vacant months."
+            "text": "Yes. We regularly install windows, bathrooms, siding, and doors for seasonal Piseco camps, with work built to hold up through both occupied and vacant months."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you protect Piseco homes from mountain weather?",
+          "name": "How do your installations handle Piseco mountain weather?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We use weather-sealed windows, moisture-resistant bathroom materials, durable siding, and secure door systems selected for Adirondack temperature swings, wind, and precipitation."
+            "text": "We use weather-sealed windows, moisture-resistant bathroom materials, durable siding, and solid entry doors selected for Adirondack temperature swings, wind, and precipitation."
           }
         },
         {
@@ -152,7 +152,7 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
           "name": "Do your Piseco installations include warranty coverage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every installation includes lifetime-backed coverage, giving homeowners long-term confidence in their property protection upgrades."
+            "text": "Yes. Every installation includes lifetime-backed coverage on parts and labor, for as long as you own the home."
           }
         }
       ]
@@ -163,10 +163,10 @@ export default function TownFAQSchema({ townName, townSlug }: TownFAQProps) {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What property protection services do you provide in Hinckley?",
+          "name": "What services do you provide in Hinckley?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We provide full-service protection upgrades in Hinckley including replacement windows, bathroom remodel systems, exterior siding, and secure entry doors."
+            "text": "We install replacement windows, bathroom remodels, exterior siding, and entry doors throughout Hinckley and the surrounding reservoir communities."
           }
         },
         {
